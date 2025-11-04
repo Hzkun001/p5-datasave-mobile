@@ -1,35 +1,91 @@
-# P5 Data Save (230104040118)
+# 📦 P5 Data Save
 
-Ini adalah proyek aplikasi Android sederhana yang dibuat untuk tujuan edukasi, menunjukkan berbagai cara menyimpan data di Android menggunakan Jetpack Compose.
+Aplikasi Android sederhana untuk mendemonstrasikan berbagai metode penyimpanan data menggunakan Jetpack Compose.
 
-## Fitur
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0df28201-ab1c-4129-aa3a-7d5cbb23bcdb" width="260"/>
+  <img src="https://github.com/user-attachments/assets/708d7dd8-edf4-4a39-bf78-ce2fc585b034" width="260"/>
+  <img src="https://github.com/user-attachments/assets/dafdb5a3-38ad-4323-9200-74f27ed46a26" width="260"/>
+</p>
 
-- **UI Modern:** Dibangun sepenuhnya dengan Jetpack Compose.
-- **Tema Dinamis:** Mendukung tema terang dan gelap, dengan kemampuan untuk menyimpan preferensi pengguna.
-- **Penyimpanan Data:**
-    - **SharedPreferences:** Contoh penggunaan SharedPreferences untuk menyimpan data sederhana seperti nama, NIM, dan preferensi tema.
-    - **Penyimpanan Internal:** Contoh membaca dan menulis ke file di penyimpanan internal perangkat.
-- **Navigasi:** Menggunakan `NavHost` dari Jetpack Compose untuk navigasi antar layar.
-- **Arsitektur:** Menggunakan ViewModel untuk memisahkan logika bisnis dari UI, memastikan aplikasi yang lebih stabil dan dapat diuji.
+## 🏷️ Badge
 
-## Struktur Proyek
+![Build](https://img.shields.io/badge/build-passing-brightgreen)
+![Compose](https://img.shields.io/badge/Jetpack-Compose-blue)
+![Kotlin](https://img.shields.io/badge/Kotlin-1.9+-orange)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-- **`data/prefs`**: Berisi `PreferencesRepository` untuk mengelola data yang disimpan di SharedPreferences.
-- **`navigation`**: Mengatur `NavGraph` dan semua rute navigasi aplikasi.
-- **`ui/screens`**: Berisi semua layar Composable untuk setiap fitur.
-- **`ui/theme`**: Tema aplikasi, termasuk warna dan tipografi.
-- **`ui/viewmodel`**: Berisi `MainViewModel` untuk mengelola status UI dan interaksi data.
+## ✨ Fitur Utama
 
-## Cara Menjalankan
+- UI modern full Jetpack Compose
+- Light/Dark mode tersimpan
+- SharedPreferences (nama, NIM, tema)
+- File Internal (baca & tulis file)
+- Navigasi terstruktur (NavHost)
+- ViewModel sebagai state manager
 
-1.  **Clone repositori ini:**
-    ```bash
-    git clone <URL_REPOSITORI_ANDA>
-    ```
-2.  **Buka di Android Studio:**
-    - Buka Android Studio.
-    - Pilih "Open an existing project".
-    - Arahkan ke direktori tempat Anda meng-clone repositori ini.
-3.  **Jalankan aplikasi:**
-    - Pilih emulator atau perangkat fisik.
-    - Klik tombol "Run".
+## 📸 Galeri
+
+Home → assets/screenshots/home.png  
+SharedPreferences → assets/screenshots/sharedprefs.png  
+File Handling → assets/screenshots/files.png  
+About → assets/screenshots/about.png  
+Dark Mode → assets/screenshots/darkmode.png  
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a908114b-a497-4b17-984f-d4997e6704ca" width="220"/>
+  <img src="https://github.com/user-attachments/assets/a908114b-a497-4b17-984f-d4997e6704ca" width="220"/>
+  <img src="https://github.com/user-attachments/assets/a908114b-a497-4b17-984f-d4997e6704ca" width="220"/>
+</p>
+
+## 🧩 Struktur Proyek
+
+app/  
+├─ data/  
+│  └─ prefs/  
+├─ navigation/  
+├─ ui/  
+│  ├─ screens/  
+│  ├─ components/  
+│  └─ theme/  
+└─ viewmodel/  
+
+## 🔧 Teknologi
+
+- Kotlin
+- Jetpack Compose
+- Material3
+- ViewModel
+- SharedPreferences
+- Internal Storage
+- Navigation Compose
+
+## 🚀 Instalasi & Menjalankan
+
+1) Clone repository  
+   git clone https://github.com/Hzkun001/p5-datasave-mobile.git
+
+2) Buka di Android Studio
+
+3) Run ke emulator / device
+
+## 🎯 Tujuan Belajar
+
+- State management (ViewModel)
+- Navigation Compose
+- Persistent storage
+- MVVM basic
+- UI modular
+
+## 🏗️ Roadmap
+
+- Integrasi DataStore
+- Cloud sync (Firebase)
+- Unit Test
+- Encryption
+
+## 🤝 Kontribusi
+
+Pull request welcome!  
+Diskusi di issues.
+
